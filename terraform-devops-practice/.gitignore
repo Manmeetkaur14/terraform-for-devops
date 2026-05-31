@@ -1,0 +1,8 @@
+terraform.tfstate
+.terraform/
+*.tfstate
+*.tfstate.backup
+terrform_automate_key
+*.pem
+terrform_automate_key
+EOF
